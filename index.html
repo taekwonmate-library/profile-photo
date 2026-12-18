@@ -948,7 +948,7 @@ T.qna={label:'질문과 답',draw(x,pv){const p=part(),a=p.acc,ink='#17181F';x.f
   x.fillStyle=mix(a,'#ffffff',.6);x.beginPath();x.arc(805,690,330,0,7);x.fill();
   person(x,{cx:805,bottom:1080,h:910,noGhost:true},pv);
   txt(x,join('  ',D.team,p.ko),64,92,{font:`700 28px ${F.ui}`,color:mix(a,'#000000',.35)});
-  const n=fit(x,D.name+' 인터뷰',q=>`800 ${q}px ${F.ui}`,600,108,50);txt(x,D.name+' 인터뷰',60,112+n,{font:`800 ${n}px ${F.ui}`,color:ink});
+  const n=fit(x,D.name,q=>`800 ${q}px ${F.ui}`,600,136,50);txt(x,D.name,60,112+n,{font:`800 ${n}px ${F.ui}`,color:ink});
   txt(x,gisu(),64,160+n,{font:`600 26px ${F.ui}`,color:'#5A5C68'});
   const S=stats().slice(0,4),y0=330,st=Math.min(180,720/Math.max(1,S.length));
   S.forEach((s,i)=>{let y=y0+i*st;if(s.k){const q=s.k+josa(s.k)+'?',fs=fit(x,q,z=>`600 ${z}px ${F.ui}`,300,27,18);x.font=`600 ${fs}px ${F.ui}`;const w=x.measureText(q).width+52;x.fillStyle='#fff';rr(x,60,y,w,56,28);x.fill();x.beginPath();x.moveTo(74,y+30);x.lineTo(52,y+60);x.lineTo(100,y+52);x.fill();txt(x,q,86,y+38,{font:`600 ${fs}px ${F.ui}`,color:ink})}
